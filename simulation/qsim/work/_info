@@ -1,0 +1,75 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/proekt1_FPGA_MACHINE_CONTROL/simulation/qsim
+vhard_block
+Z1 !s110 1761470307
+!i10b 1
+!s100 ^OC_f@ngl=;JFDk@@A6`a0
+I5M0`HG<STj6LP:SO=YUdJ3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1761470305
+Z4 8MachineControl_top.vo
+Z5 FMachineControl_top.vo
+L0 373
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1761470307.000000
+Z8 !s107 MachineControl_top.vo|
+Z9 !s90 -work|work|MachineControl_top.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vMachineControl_top
+R1
+!i10b 1
+!s100 6CYDmOD4i28S0h;OLc8X02
+I5fM`0@eWhCVQXC8MNJR_m1
+R2
+R0
+R3
+R4
+R5
+L0 31
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+n@machine@control_top
+vMachineControl_top_vlg_vec_tst
+R1
+!i10b 1
+!s100 J7]>amH73BfmBK?68QKhf2
+IK`eHRPWRcM<=Kcf2^Q8S30
+R2
+R0
+w1761470304
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
+n@machine@control_top_vlg_vec_tst

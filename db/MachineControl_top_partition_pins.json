@@ -1,0 +1,53 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "MOT_ENA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "MOT_ENA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "MOT_ENA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "LED_GREEN_OK",
+					"strict" : false
+				},
+				{
+					"name" : "LED_RED_ERR",
+					"strict" : false
+				},
+				{
+					"name" : "FAIL_SENSn[0]",
+					"strict" : false
+				},
+				{
+					"name" : "MOT_ERR[0]",
+					"strict" : false
+				},
+				{
+					"name" : "MOT_ERR[1]",
+					"strict" : false
+				},
+				{
+					"name" : "MOT_ERR[2]",
+					"strict" : false
+				},
+				{
+					"name" : "FAIL_SENSn[1]",
+					"strict" : false
+				},
+				{
+					"name" : "FAIL_SENSn[2]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
